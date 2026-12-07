@@ -1,5 +1,5 @@
-## Name : Aaron alex p
-## Register no: 212224230002
+## Name : Akbar I
+## Register no: 212224230014
 ## Date: 18.11.2026
 
 # Experiment No. 2 
